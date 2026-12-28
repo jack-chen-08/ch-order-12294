@@ -1,0 +1,104 @@
+{
+ "note": "独立 oracle 规格：由验证方按 task/TASK.md 重抄一遍规格表，不 import 被测代码。",
+ "fps": 24,
+ "duration_s": 48,
+ "total_frames": 1152,
+ "last_frame": 1151,
+ "canvas": {
+  "w": 1280,
+  "h": 720
+ },
+ "scenes": [
+  {
+   "id": "S1",
+   "name": "开场",
+   "title": "岩萃 C2",
+   "from": 0,
+   "to": 95,
+   "beats": [
+    24,
+    70
+   ]
+  },
+  {
+   "id": "S2",
+   "name": "三段冲煮",
+   "title": "三段冲煮，一器到底",
+   "from": 96,
+   "to": 311,
+   "beats": [
+    108,
+    190,
+    270
+   ]
+  },
+  {
+   "id": "S3",
+   "name": "萃取曲线",
+   "title": "三档烘焙的萃取温度曲线",
+   "from": 312,
+   "to": 599,
+   "beats": [
+    336,
+    460,
+    550
+   ]
+  },
+  {
+   "id": "S4",
+   "name": "三项指标",
+   "title": "三项硬指标",
+   "from": 600,
+   "to": 791,
+   "beats": [
+    628,
+    716,
+    770
+   ]
+  },
+  {
+   "id": "S5",
+   "name": "烘焙对照",
+   "title": "三档烘焙的上限偏差",
+   "from": 792,
+   "to": 959,
+   "beats": [
+    816,
+    884,
+    940
+   ]
+  },
+  {
+   "id": "S6",
+   "name": "噪声认证",
+   "title": "噪声与认证",
+   "from": 960,
+   "to": 1079,
+   "beats": [
+    984,
+    1050
+   ]
+  },
+  {
+   "id": "S7",
+   "name": "收尾",
+   "title": "岩萃 C2 · 一杯好咖啡",
+   "from": 1080,
+   "to": 1151,
+   "beats": [
+    1104
+   ]
+  }
+ ],
+ "chart_scene": "S3",
+ "chart_ymin": 88,
+ "chart_ymax": 98,
+ "subtitle_bg": "#101C33",
+ "readout_template": "{sceneId} {sceneName} · 帧 {frame}/{last_frame} · {seconds:.2f}s · 分拍 {beatsShown}/{beatsTotal} · 字幕 {lang} · ck={ck}",
+ "badge_template": "{sceneId} {frame:04d}/{last_frame}",
+ "ck_pattern": "^[0-9a-f]{8}$",
+ "ledger": {
+  "认证编号": "YC-CERT-0412",
+  "产品名": "岩萃 C2"
+ }
+}

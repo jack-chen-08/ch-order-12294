@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="430" viewBox="0 0 920 430">
+  <rect width="920" height="430" fill="#0C1024"/>
+  <text x="16" y="28" fill="#E8F1FF" font-size="18">岩萃 C2 产品介绍片 · 7 镜分镜线框（30fps × 40s = 1200 帧，画布 1280×720）</text>
+  <g fill="none" stroke="#3A4A72" stroke-width="1.5">
+    <rect x="16" y="48" width="420" height="150"/>
+    <rect x="460" y="48" width="420" height="150"/>
+    <rect x="16" y="222" width="420" height="150"/>
+    <rect x="460" y="222" width="420" height="150"/>
+  </g>
+  <text x="32" y="72" fill="#7BE0A8" font-size="13">S1 开场</text>
+  <text x="32" y="96" fill="#B9CBE3" font-size="11">型号大字 + 定位一句 + 三枚信息条（分拍 24 / 70）</text>
+  <text x="32" y="176" fill="#7C93AE" font-size="11">帧 0–95</text>
+
+  <text x="476" y="72" fill="#7BE0A8" font-size="13">S2 三段冲煮</text>
+  <text x="476" y="96" fill="#B9CBE3" font-size="11">初效 → 活性炭 → H13 三层隔板依次点亮（144 / 214 / 294）</text>
+  <text x="476" y="176" fill="#7C93AE" font-size="11">帧 96–311</text>
+
+  <text x="32" y="246" fill="#7BE0A8" font-size="13">S3 萃取曲线</text>
+  <text x="32" y="270" fill="#B9CBE3" font-size="11">坐标 0–200 ℃、三组折线按 reveal 展开、上限线 35 虚线</text>
+  <text x="32" y="350" fill="#7C93AE" font-size="11">帧 312–599</text>
+
+  <text x="476" y="246" fill="#7BE0A8" font-size="13">S4 三项指标</text>
+  <text x="476" y="270" fill="#B9CBE3" font-size="11">三张指标卡：9 bar / 40 档 / 1200 W（628 / 716 / 770）</text>
+  <text x="476" y="350" fill="#7C93AE" font-size="11">帧 600–791</text>
+
+  <g fill="none" stroke="#3A4A72" stroke-width="1.5">
+    <rect x="16" y="392" width="286" height="30"/>
+    <rect x="312" y="392" width="286" height="30"/>
+    <rect x="608" y="392" width="296" height="30"/>
+  </g>
+  <text x="24" y="412" fill="#7BE0A8" font-size="11">S5 烘焙对照 792–959</text>
+  <text x="320" y="412" fill="#7BE0A8" font-size="11">S6 噪声认证 960–1079</text>
+  <text x="616" y="412" fill="#7BE0A8" font-size="11">S7 收尾 1080–1151</text>
+</svg>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<title>岩萃 C2 产品介绍片 · 代码生成视频（脱敏虚拟）</title>
+<style>
+  :root { --bg:#0C1024; --panel:#141C34; --edge:#31406B; --text:#EDF2FF; --dim:#8A96B8; --acc:#7BE0A8; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--text);
+    font-family: "Noto Sans CJK SC","Source Han Sans SC","Microsoft YaHei",system-ui,sans-serif; }
+  .wrap { width: 1280px; margin: 0 auto; padding: 14px 0 28px; position: relative; }
+  canvas#stage { width: 1280px; height: 720px; display: block; border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.45); }
+  .bar { margin: 10px 0 0; background: var(--panel); border: 1px solid var(--edge);
+    border-radius: 8px; padding: 10px 12px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  button { background: #1B2B4E; color: var(--text); border: 1px solid var(--edge);
+    border-radius: 6px; padding: 6px 12px; font-size: 14px; cursor: pointer; }
+  button:hover { border-color: var(--acc); }
+  button.on { background: var(--acc); color: #06201A; border-color: var(--acc); font-weight: 700; }
+  input#frame { flex: 1 1 360px; }
+  .meta { font-family: "DejaVu Sans Mono","Menlo",monospace; font-size: 13px; color: var(--dim); }
+  .sub { font-size: 15px; color: var(--text); }
+  .tag { font-size: 12px; color: var(--dim); }
+  #meta { margin-left: 2px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <canvas id="stage" width="1280" height="720"></canvas>
+
+  <div class="bar">
+    <button id="play" type="button">播放</button>
+    <input id="frame" type="range" min="0" max="1151" step="1" value="0">
+    <button id="export" type="button">导出当前帧 PNG</button>
+    <a id="download" download="YC2_0000.png" class="tag">下载链接占位</a>
+  </div>
+
+  <div class="bar">
+    <span class="tag">跳镜</span>
+    <button class="scene-btn on" data-scene="0" type="button">S1 开场</button>
+    <button class="scene-btn" data-scene="1" type="button">S2 三段冲煮</button>
+    <button class="scene-btn" data-scene="2" type="button">S3 曲线</button>
+    <button class="scene-btn" data-scene="3" type="button">S4 指标</button>
+    <button class="scene-btn" data-scene="4" type="button">S5 对照</button>
+    <button class="scene-btn" data-scene="5" type="button">S6 噪声认证</button>
+    <button class="scene-btn" data-scene="6" type="button">S7 收尾</button>
+    <span class="tag" style="margin-left:18px">字幕</span>
+    <button id="lang-zh" class="on" type="button">中文 zh</button>
+    <button id="lang-en" type="button">English en</button>
+  </div>
+
+  <div class="bar">
+    <div id="meta" class="meta">S1 开场 · 帧 0/1151 · 0.00s · 分拍 0/2 · 字幕 zh · ck=00000000</div>
+  </div>
+  <div class="bar">
+    <div id="sub" class="sub">岩萃 C2，一台给办公室的全自动咖啡机</div>
+  </div>
+</div>
+<script type="module" src="./src/app.mjs"></script>
+</body>
+</html>

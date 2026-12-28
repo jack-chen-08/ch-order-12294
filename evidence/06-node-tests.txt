@@ -1,0 +1,122 @@
+复跑命令：cd solution && node --test tests/timeline.test.mjs
+期望末行：# fail 0
+实跑 exit=0
+
+TAP version 13
+# Subtest: T01 成片规格：24fps × 48s = 1152 帧
+ok 1 - T01 成片规格：24fps × 48s = 1152 帧
+  ---
+  duration_ms: 2.0094
+  type: 'test'
+  ...
+# Subtest: T02 七镜连续无缝，并集恰为 0..1151
+ok 2 - T02 七镜连续无缝，并集恰为 0..1151
+  ---
+  duration_ms: 0.449
+  type: 'test'
+  ...
+# Subtest: T03 七镜标题逐字一致
+ok 3 - T03 七镜标题逐字一致
+  ---
+  duration_ms: 0.7956
+  type: 'test'
+  ...
+# Subtest: T04 边界取镜正确（首帧、末帧、镜界各测）
+ok 4 - T04 边界取镜正确（首帧、末帧、镜界各测）
+  ---
+  duration_ms: 0.6253
+  type: 'test'
+  ...
+# Subtest: T05 帧-秒换算单向唯一，越界钳位
+ok 5 - T05 帧-秒换算单向唯一，越界钳位
+  ---
+  duration_ms: 0.3465
+  type: 'test'
+  ...
+# Subtest: T06 全片进度：帧 576 恰为 0.5
+ok 6 - T06 全片进度：帧 576 恰为 0.5
+  ---
+  duration_ms: 0.2097
+  type: 'test'
+  ...
+# Subtest: T07 分拍计数口径：帧 ≥ 起始帧即计入，镜首帧为 0
+ok 7 - T07 分拍计数口径：帧 ≥ 起始帧即计入，镜首帧为 0
+  ---
+  duration_ms: 0.2656
+  type: 'test'
+  ...
+# Subtest: T08 镜内分拍计数单调不减，且不超过本镜分拍总数
+ok 8 - T08 镜内分拍计数单调不减，且不超过本镜分拍总数
+  ---
+  duration_ms: 2.2119
+  type: 'test'
+  ...
+# Subtest: T09 各镜分拍总数与分拍起始帧表一致
+ok 9 - T09 各镜分拍总数与分拍起始帧表一致
+  ---
+  duration_ms: 0.614001
+  type: 'test'
+  ...
+# Subtest: T10 指纹：同帧同值、相邻帧异值、8 位十六进制小写
+ok 10 - T10 指纹：同帧同值、相邻帧异值、8 位十六进制小写
+  ---
+  duration_ms: 1.6377
+  type: 'test'
+  ...
+# Subtest: T11 字幕双语：7 镜齐全、英文纯 ASCII、中英不相同
+ok 11 - T11 字幕双语：7 镜齐全、英文纯 ASCII、中英不相同
+  ---
+  duration_ms: 0.3392
+  type: 'test'
+  ...
+# Subtest: T12 读数行逐字格式
+ok 12 - T12 读数行逐字格式
+  ---
+  duration_ms: 0.2777
+  type: 'test'
+  ...
+# Subtest: T13 角标四位补零
+ok 13 - T13 角标四位补零
+  ---
+  duration_ms: 0.1455
+  type: 'test'
+  ...
+# Subtest: T14 CSV 解析：缺列即报错；注释行跳过
+ok 14 - T14 CSV 解析：缺列即报错；注释行跳过
+  ---
+  duration_ms: 0.5036
+  type: 'test'
+  ...
+# Subtest: T15 曲线：三组 × 四采样点，reveal/pos/插值口径
+ok 15 - T15 曲线：三组 × 四采样点，reveal/pos/插值口径
+  ---
+  duration_ms: 0.2998
+  type: 'test'
+  ...
+# Subtest: T16 统计：三组均值与对上限线的最大偏差
+ok 16 - T16 统计：三组均值与对上限线的最大偏差
+  ---
+  duration_ms: 0.1943
+  type: 'test'
+  ...
+# Subtest: T17 画面纯函数：源码禁 Math.random / Date.now / performance.now 进画面
+ok 17 - T17 画面纯函数：源码禁 Math.random / Date.now / performance.now 进画面
+  ---
+  duration_ms: 17.239801
+  type: 'test'
+  ...
+# Subtest: T18 零外部依赖 + CSV 数值不写进代码
+ok 18 - T18 零外部依赖 + CSV 数值不写进代码
+  ---
+  duration_ms: 15.518601
+  type: 'test'
+  ...
+1..18
+# tests 18
+# suites 0
+# pass 18
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 201.405316

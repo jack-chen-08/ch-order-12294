@@ -1,0 +1,30 @@
+{
+  "S1": {
+    "zh": "一台 1.2 升锅炉、40 档锥刀研磨，把一颗豆子交给一只杯子。",
+    "en": "A 1.2 litre boiler and forty grind settings: from bean to cup."
+  },
+  "S2": {
+    "zh": "研磨、萃取、奶泡，三段冲煮，一器到底走完。",
+    "en": "Grind, brew, steam: three stages, one machine."
+  },
+  "S3": {
+    "zh": "三档烘焙，四个采样时刻，萃取水温都在 92 度上下。",
+    "en": "Three roasts, four sampling times, brew water hovering around ninety-two."
+  },
+  "S4": {
+    "zh": "恒定 9 bar、40 档研磨、1200 W 锅炉。",
+    "en": "9 bar constant pressure, 40 grind settings, a 1200 W boiler."
+  },
+  "S5": {
+    "zh": "深烘偏差最大 4.4 ℃，中烘 1.1，浅烘 1.4。",
+    "en": "Dark roast deviates up to 4.4 degrees, medium 1.1, light 1.4."
+  },
+  "S6": {
+    "zh": "研磨档 58 dB，通过 YC-CERT-0412 认证。",
+    "en": "58 dB at the grind setting, certified under YC-CERT-0412."
+  },
+  "S7": {
+    "zh": "岩萃 C2，把一杯好咖啡留给你。",
+    "en": "Yancui C2. A good cup, kept for you."
+  }
+}

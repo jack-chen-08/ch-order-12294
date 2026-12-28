@@ -1,0 +1,42 @@
+# mutants · 6 条定向破坏（每条都必须被 verifier 抓红）
+
+复跑命令：python3 scripts/run_matrix.py --only mutants（逐条施改变异体后跑 verifier）
+期望：6/6 全部被抓（每条 exit != 0）
+实跑：6/6 抓到（红），漏网 0 条
+
+M1 成片时长少 1 秒（48→47，帧数 1152→1128）
+  改动：solution/src/timeline.mjs :: 'export const DURATION_S = 48;' → 'export const DURATION_S = 47;'
+  pytest exit=1 通过=17 失败=3 → 抓到（红）
+  声明应抓用例命中：['test_03_state_matches_oracle_all_frames', 'test_04_readout_line_format', 'test_07_slider_scrub']
+  失败用例：test_03_state_matches_oracle_all_frames、test_04_readout_line_format、test_07_slider_scrub
+
+M2 分拍计数失真（每镜一开场就把所有分拍算上）
+  改动：solution/src/timeline.mjs :: 'for (const b of bs) if (b <= f) n += 1;' → 'n = bs.length;'
+  pytest exit=1 通过=18 失败=2 → 抓到（红）
+  声明应抓用例命中：['test_03_state_matches_oracle_all_frames', 'test_04_readout_line_format']
+  失败用例：test_03_state_matches_oracle_all_frames、test_04_readout_line_format
+
+M3 字幕不跟随语言切换（永远出中文行）
+  改动：solution/src/timeline.mjs :: "const lang = opts.lang === 'en' ? 'en' : 'zh';" → "const lang = 'zh';"
+  pytest exit=1 通过=19 失败=1 → 抓到（红）
+  声明应抓用例命中：['test_09_lang_toggle']
+  失败用例：test_09_lang_toggle
+
+M4 曲线插值塌成阶梯（t 恒为 0，不按镜内进度推进）
+  改动：solution/src/data.mjs :: 'const t = pos - i0;' → 'const t = 0;'
+  pytest exit=1 通过=19 失败=1 → 抓到（红）
+  声明应抓用例命中：['test_05_chart_series_matches_oracle']
+  失败用例：test_05_chart_series_matches_oracle
+
+M5 绘制掺随机噪点（同帧两次画不出一样像素）
+  改动：solution/src/render.mjs :: 'background(ctx, W, H, si);' → 'background(ctx, W, H, si);\n  ctx.save();\n  ctx.fillStyle = `'
+  pytest exit=1 通过=19 失败=1 → 抓到（红）
+  声明应抓用例命中：['test_10_pixel_determinism']
+  失败用例：test_10_pixel_determinism
+
+M6 曲线数值写死在代码里（改 CSV 不跟随）
+  改动：solution/src/data.mjs :: 'out[k] = lerp(series[k].meas[i0], series[k].meas[i1], t);' → 'out[k] = { A: 90.8, B: 92.2, C: 94.1 }[k];'
+  pytest exit=1 通过=18 失败=2 → 抓到（红）
+  声明应抓用例命中：['test_05_chart_series_matches_oracle', 'test_16_csv_mutation_changes_curve']
+  失败用例：test_05_chart_series_matches_oracle、test_16_csv_mutation_changes_curve
+

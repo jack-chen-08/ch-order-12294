@@ -1,0 +1,8 @@
+# initial · starter 骨架当作答
+
+复跑命令：python3 scripts/run_matrix.py（会把 starter 装进 solution 再跑 verifier）
+期望：FAIL（必红）
+实跑：pytest exit=1 通过=3 失败=2 错误=15
+末行：2 failed, 3 passed, 15 errors in 30.21s
+node 自测：exit=1 pass=0 fail=- (缺 solution/tests/timeline.test.mjs)
+失败用例：test_01_solution_files_present、test_16_csv_mutation_changes_curve
